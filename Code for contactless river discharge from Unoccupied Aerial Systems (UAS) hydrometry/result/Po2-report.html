@@ -1,0 +1,214 @@
+
+        <html>
+        <head>
+            <title>UAWOS Discharge Report - Po2</title>
+            <link rel="icon" type="image/png" href="c:\users\ge86naf\onedrive\paper\discharge estimation\feedback\table\discharge_processing_example\logo\UAWOS_logo.jpg">
+            <style>
+                body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 40px; }
+                .header { display: flex; align-items: center; }
+                .header img { width: 100px; margin-right: 20px; }
+                .header h1 { font-size: 24px; }
+                .result-table { margin-top: 20px; border-collapse: collapse; width: 100%; font-size: 18px}
+                .result-table th, .result-table td { border: 1px solid #999; padding: 8px; }
+            </style>
+        </head>
+        <body>
+            <div class='header'>
+                <img src='c:\users\ge86naf\onedrive\paper\discharge estimation\feedback\table\discharge_processing_example\logo\UAWOS_logo.jpg'>
+                <h1>UAWOS Discharge Measurement Report</h1>
+            </div>
+            <h2>Cross Section: Po2</h2>
+            <p style='font-size:22px;'><strong>Calculation Mode:</strong> Uncertainty considered (Monte Carlo).</p>
+            <img src='c:\users\ge86naf\onedrive\paper\discharge estimation\feedback\table\discharge_processing_example\result\Po2-geometry.png' style='width:90%;'>
+            <h3>Table 1: Cross Section Properties</h3><table border="1" class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>CS name</th>
+      <th>CS area [m2]</th>
+      <th>Width [m]</th>
+      <th>CS depth [m]</th>
+      <th>Hydraulic_radius [m]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Po2</td>
+      <td>101.52</td>
+      <td>78.866</td>
+      <td>1.285</td>
+      <td>1.277</td>
+    </tr>
+  </tbody>
+</table>
+            <h3>Table 2: Velocity Index (α)</h3><table border="1" class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>085 method</th>
+      <th>log law method</th>
+      <th>power law method</th>
+      <th>entropy method</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0.85</td>
+      <td>0.73</td>
+      <td>0.791</td>
+      <td>0.915</td>
+    </tr>
+  </tbody>
+</table>
+            <h3>Table 3: Discharge Results and Roughness (Without Uncertainty)</h3><table border="1" class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Q_085</th>
+      <th>Ks_085</th>
+      <th>Q_log</th>
+      <th>Ks_log</th>
+      <th>Q_power</th>
+      <th>Ks_power</th>
+      <th>Q_entropy</th>
+      <th>Ks_entropy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>139.44</td>
+      <td>32.45</td>
+      <td>119.81</td>
+      <td>24.74</td>
+      <td>129.73</td>
+      <td>26.78</td>
+      <td>150.05</td>
+      <td>30.98</td>
+    </tr>
+  </tbody>
+</table>
+            <h3>Table 4: Uncertainty Analysis – Mean Values</h3><table border="1" class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Q_085_mean</td>
+      <td>139.185</td>
+    </tr>
+    <tr>
+      <td>Ks_085_mean</td>
+      <td>32.632</td>
+    </tr>
+    <tr>
+      <td>Q_log_mean</td>
+      <td>120.013</td>
+    </tr>
+    <tr>
+      <td>Ks_log_mean</td>
+      <td>24.927</td>
+    </tr>
+    <tr>
+      <td>Q_power_mean</td>
+      <td>129.595</td>
+    </tr>
+    <tr>
+      <td>Ks_power_mean</td>
+      <td>26.916</td>
+    </tr>
+    <tr>
+      <td>Q_entropy_mean</td>
+      <td>149.585</td>
+    </tr>
+    <tr>
+      <td>Ks_entropy_mean</td>
+      <td>31.074</td>
+    </tr>
+  </tbody>
+</table>
+            <h3>Table 5: Uncertainty Analysis – Standard Deviations</h3><table border="1" class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Q_085_std</td>
+      <td>0.663</td>
+    </tr>
+    <tr>
+      <td>Ks_085_std</td>
+      <td>0.149</td>
+    </tr>
+    <tr>
+      <td>Q_log_std</td>
+      <td>0.920</td>
+    </tr>
+    <tr>
+      <td>Ks_log_std</td>
+      <td>0.200</td>
+    </tr>
+    <tr>
+      <td>Q_power_std</td>
+      <td>0.690</td>
+    </tr>
+    <tr>
+      <td>Ks_power_std</td>
+      <td>0.137</td>
+    </tr>
+    <tr>
+      <td>Q_entropy_std</td>
+      <td>0.625</td>
+    </tr>
+    <tr>
+      <td>Ks_entropy_std</td>
+      <td>0.094</td>
+    </tr>
+  </tbody>
+</table>
+            <h3>Table 6: Relative Contribution to Total Uncertainty [%]</h3><table border="1" class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Bathymetry</th>
+      <th>Velocity</th>
+      <th>WSS</th>
+      <th>WSE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Q_085</td>
+      <td>8.657400</td>
+      <td>75.794414</td>
+      <td>0.000000</td>
+      <td>9.537665</td>
+    </tr>
+    <tr>
+      <td>Q_log</td>
+      <td>0.364593</td>
+      <td>116.672433</td>
+      <td>0.128510</td>
+      <td>1.489201</td>
+    </tr>
+    <tr>
+      <td>Q_power</td>
+      <td>4.991512</td>
+      <td>90.719286</td>
+      <td>0.013897</td>
+      <td>5.912671</td>
+    </tr>
+    <tr>
+      <td>Q_entropy</td>
+      <td>16.529468</td>
+      <td>47.671295</td>
+      <td>0.040418</td>
+      <td>18.986413</td>
+    </tr>
+  </tbody>
+</table>
+        </body>
+        </html>
+        
